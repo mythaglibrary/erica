@@ -12,5 +12,6 @@ Enter code by going Settings - > Account - > Redemption Code
 - `AZHL-CZDW-BKPS` <t:1796659080:R>
 - `AKEY-MLWW-BUDQ` <t:1796659080:R>
 - `YJSA-AKBM-ENEN` <t:1796831940:R>
+- `VDUY-VPYD-DQBP` <t:1797004740:R>
 
 Please check in <#1355094251775459399> for future codes!
