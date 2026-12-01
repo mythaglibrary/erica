@@ -14,5 +14,6 @@ Enter code by going Settings - > Account - > Redemption Code
 - `VDUY-VPYD-DQBP` <t:1797004740:R>
 - `KMAT-DDSC-WRFQ` <t:1797263940:R>
 - `Happy3rdAnni` <t:1796338860:R>
+- `DC70000` <t:1797293040:R>
 
 Please check in <#1355094251775459399> for future codes!
