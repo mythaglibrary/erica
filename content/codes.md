@@ -13,6 +13,6 @@ Enter code by going Settings - > Account - > Redemption Code
 - `KMAT-DDSC-WRFQ` <t:1797263940:R>
 - `DC70000` <t:1797293040:R>
 - `NTLC-PULA-KVSW` <t:1797811200:R>
-- `RYXC-SHMH-YNXV` <t:1797811200:D>
+- `RYXC-SHMH-YNXV` <t:1797811200:R>
 
 Please check in <#1355094251775459399> for future codes!
