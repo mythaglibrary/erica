@@ -4,6 +4,7 @@ Please be sure to check out our <#1304022827824844842>  section! Here are a few 
 - [Game/Realms/Stats Mechanics Guide](https://discord.com/channels/1131791637933199470/1511362816362283118) by Mythag Library
 - [Store Guide](https://discordapp.com/channels/1131791637933199470/1442292634575175710) by Mythag Library
 - [Morimens full Database, Teambuiler and more](https://skeydb.com/#/database) by Fjant
+- [Complete damage and other important formulas](https://formulas.moriformulas.workers.dev/infographics/) by No Wave
 - [Mechanics Calculator & Effect Search Engine](https://app.mothertree.workers.dev/) by Aurora
 - [D-tide map, enemy info and extra resources (basic Discord info requested only for the Borrow function)](https://shaggai.amiadesu.com/) by 🐜
 ## Mode Specific
