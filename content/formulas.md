@@ -1,2 +1,2 @@
 From No Wave
-Damage and other important formulas: <https://formulas.moriformulas.workers.dev/infographics/>
+Damage and other important formulas + calculator: <https://formulas.moriformulas.workers.dev/>
