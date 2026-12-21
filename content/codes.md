@@ -8,8 +8,6 @@ Enter code by going Settings - > Account - > Redemption Code
 - `Dc5000`  **never expire**
 - `Silverkey`  **never expire**
 - `YouSavedMorimens`  **never expire**
-- `NTLC-PULA-KVSW` <t:1797811200:R>
-- `RYXC-SHMH-YNXV` <t:1797811200:R>
 - `SYSV-GNQY-XDZL` <t:1798041540:R>
 - `YDAV-EPCD-PCVN` <t:1798214340:R>
 - `QLHG-HPPN-JZPS` <t:1798732740:R>
