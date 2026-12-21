@@ -1,5 +1,6 @@
 Vortice guides:
- 
+
+Cheri - <https://mythag.net/handbook/awakeners/vortice/>
 Angbak - <https://www.reddit.com/r/Morimens/s/zaCWyyOPVd>
 <https://www.reddit.com/r/Morimens/s/5Pa1zUiy5m>
 Ellie - <https://youtu.be/Zs2nc1waFPs?is=pLvaGxuUc1hOYvac>
