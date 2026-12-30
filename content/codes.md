@@ -11,5 +11,7 @@ Enter code by going Settings - > Account - > Redemption Code
 - `QLHG-HPPN-JZPS` <t:1798732740:R>
 - `PEDK-KJFE-GHZG` <t:1798671600:R>
 - `TNGP-XQPB-QVER` <t:1799683140:R>
+- `KXFS-EKPX-NHSH` <t:1799855940:R>
+- `Faint0307`
 
 Please check in <#1355094251775459399> for future codes!
